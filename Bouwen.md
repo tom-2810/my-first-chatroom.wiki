@@ -48,3 +48,18 @@ Vaak kan je onderscheid zien in een chat tussen je eigen berichten en die van an
 ```html
 <li id="${message.client}" class="${message.client == ioServer.id ? "me" : ""}">
 ```
+
+## Datum & Tijd
+
+Om een datum en tijd toe te voegen aan een bericht heb ik het Date() object ingezet. Deze werkt volledig lokaal waardoor de tijd altijd correct is.
+
+```js
+const date = new Date();
+let day = date.getDate();
+//enz...
+```
+```html
+<div class="date-time">
+   ${day}-${month}-${year} ${time}
+</div>
+```
