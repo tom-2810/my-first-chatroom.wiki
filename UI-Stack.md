@@ -20,11 +20,17 @@ Chat knop.
 
 ### Loading State
 
-Berichten worden geladen en/of interface wordt ingeladen.
+Berichten worden ingeladen.
+
+![image](https://github.com/tom-2810/my-first-chatroom/assets/112861614/10c9ebe8-333c-4d4f-91bc-4e23c55dec7f)
+
 
 ### Empty State
 
-Nog geen berichten en/of geef username en avatar kleur.
+Nog geen berichten.
+
+![image](https://github.com/tom-2810/my-first-chatroom/assets/112861614/4c33e6b7-e07b-4be9-bac1-b7900c1cffe0)
+
 
 ### Partial State
 
@@ -36,4 +42,6 @@ Minimaal één bericht verstuurd én ontvangen.
 
 ### Error State
 
-Verbinding verbroken. Automatisch verbinden, vervolgens handmatige verbind knop
+Verbinding verbroken. Automatisch verbinden.
+
+![image](https://github.com/tom-2810/my-first-chatroom/assets/112861614/9f4b125b-3dff-4e4b-b1ac-b5955e5ced46)
