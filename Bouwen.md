@@ -12,6 +12,8 @@ app.get('*', (req, res) => res.render('404'))
 
 Om het hebben van een username mogelijk te maken, geef ik deze mee met ieder bericht. Dit zou vast beter/slimmer kunnen, maar het viel mij op dat de client soms wordt gedisconnect (misschien ligt dit aan Adaptable).
 
+## Status
+
 Ook leek het me leuk om een soort visuele online status te geven aan de gebruikers. Een gekleurd bolletje zou mooi zijn. Ik heb hiervoor gebruik gemaakt van het disconnect event van een gebruiker. Vervolgens stuur ik het clientId naar de lokale client, als een heads-up. Daarna toggled het een `online` class, zodat de status bolletjes van ieder bijbehorend bericht veranderd.
 
 ```js
@@ -37,4 +39,12 @@ ioServer.on('status', (statusOfClient) => {
   )
   console.log(disconnectedClient)
 })
+```
+
+## Ik?
+
+Vaak kan je onderscheid zien in een chat tussen je eigen berichten en die van anderen. Dit heb ik opgelost door het clientId vanuit het ontvangen bericht te vergelijken met het lokale Id. Als deze gelijk is betekent het dat het bericht van ons afkomstig is, dus krijgt deze een `me` class, zodat dit bericht verschuift word.
+
+```html
+<li id="${message.client}" class="${message.client == ioServer.id ? "me" : ""}">
 ```
