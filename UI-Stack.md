@@ -22,6 +22,10 @@ Chat knop.
 
 Berichten worden geladen en/of interface wordt ingeladen.
 
+### Empty State
+
+Nog geen berichten en/of geef username en avatar kleur.
+
 ### Partial State
 
 Een bericht is verstuurd/ontvangen.
