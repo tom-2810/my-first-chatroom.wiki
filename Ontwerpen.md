@@ -29,3 +29,6 @@ Nadat ik een werkende prototype had gemaakt bedacht ik me, dat deze layout eigen
 
 Deze zou ik namelijk ook op andere websites kunnen toepassen als component, bijvoorbeeld op de Vervoerregio Amsterdam website zelf.
 
+## Schets
+
+![20230604_181304](https://github.com/tom-2810/my-first-chatroom/assets/112861614/95644a21-5718-4618-af46-6f164cf524ab)
