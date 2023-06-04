@@ -44,4 +44,4 @@ Minimaal één bericht verstuurd én ontvangen.
 
 Verbinding verbroken. Automatisch verbinden.
 
-![image](https://github.com/tom-2810/my-first-chatroom/assets/112861614/9f4b125b-3dff-4e4b-b1ac-b5955e5ced46)
+![image](https://github.com/tom-2810/my-first-chatroom/assets/112861614/e585ad90-b2c8-4fa6-8d66-61632e92af71)
