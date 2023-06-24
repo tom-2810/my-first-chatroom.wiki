@@ -95,3 +95,34 @@ const loadingState = document.querySelector('span.loading')
     animation: rotate .6s infinite;
 }
 ```
+
+## Emoji's
+
+```ejs
+<form>
+   <ul class="emojis">
+      <li>
+         <button type="button">🙃</button>
+      </li>
+      <li>
+         <button type="button">🫠</button>
+      </li>
+      <li>
+         <button type="button">🤣</button>
+      </li>
+...
+```
+
+```js
+let emojis = document.querySelectorAll('.emojis li button')
+
+/**
+ * When emoji button is pressed it adds to input text for message
+ */
+
+emojis.forEach(emoji => {
+  emoji.addEventListener('click', () => {
+    messageInput.value = messageInput.value + emoji.innerHTML.toString();
+  })
+})
+```
