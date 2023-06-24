@@ -8,6 +8,8 @@ app.get('/', (req, res) => res.render('chatroom'))
 app.get('*', (req, res) => res.render('404'))
 ```
 
+👋 In de laatste versie gebruik ik dit niet meer, aangezien de Chatroom als een component ingezet kan worden.
+
 # Extra functionaliteiten
 
 Om het hebben van een username mogelijk te maken, geef ik deze mee met ieder bericht. Dit zou vast beter/slimmer kunnen, maar het viel mij op dat de client soms wordt gedisconnect (misschien ligt dit aan Adaptable).
@@ -62,4 +64,30 @@ let day = date.getDate();
 <div class="date-time">
    ${day}-${month}-${year} ${time}
 </div>
+```
+
+## Loading state
+
+```ejs
+<span class="loading state">Berichten aan het inladen...
+  <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="27" cy="27" r="24.5" stroke="#F41F85" stroke-opacity="0.12" stroke-width="5" />
+    <mask id="mask0_57_48" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="54" height="54">
+      <circle cx="27" cy="27" r="24.5" stroke="#F41F85" stroke-width="5" />
+    </mask>
+    <g mask="url(#mask0_57_48)">
+      <rect x="27" width="27" height="27" fill="#F41F85" />
+    </g>
+  </svg>
+</span>
+```
+
+```js
+const loadingState = document.querySelector('span.loading')
+```
+
+```css
+.loading svg {
+    animation: rotate .6s infinite;
+}
 ```
