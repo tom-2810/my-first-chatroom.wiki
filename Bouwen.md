@@ -68,6 +68,10 @@ let day = date.getDate();
 
 ## Loading state
 
+Voordat er berichten ingeladen zijn, ziet de gebruiker een roterend kwart cirkel.
+
+![image](https://github.com/tom-2810/my-first-chatroom/assets/112861614/10c9ebe8-333c-4d4f-91bc-4e23c55dec7f)
+
 ```ejs
 <span class="loading state">Berichten aan het inladen...
   <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
