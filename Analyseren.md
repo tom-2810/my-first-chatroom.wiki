@@ -4,4 +4,4 @@ De huisstijl van een opdrachtgever implementeren op een bestaande chatroom.
 
 Opdrachtgever: Vervoerregio Amsterdam
 
-![](https://github-production-user-asset-6210df.s3.amazonaws.com/112861160/239478040-0b4135ba-bd04-4bf5-b975-7b0bb6aac1bf.svg)
+![vervoerregio_amsterdam_logo_darkmode 1](https://github.com/tom-2810/my-first-chatroom/assets/112861614/c045b22c-bd97-43c4-b844-e7c93721ce2c)
