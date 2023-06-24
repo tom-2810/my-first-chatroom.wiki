@@ -33,4 +33,4 @@ Hiermee laat ik de onnodige velden verdwijnen én worden ze genegeerd door scree
 
 # User testing
 
-Ook heb ik de chatroom link regelmatig rond gestuurd als grapje, waarna ik vervolgens feedback kreeg en toekomstige wensen, zoals een profielfoto.
+Ook heb ik de chatroom link regelmatig rondgestuurd als grapje, waarna ik vervolgens feedback kreeg en toekomstige wensen, zoals een profielfoto.
